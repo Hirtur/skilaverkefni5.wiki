@@ -1,5 +1,5 @@
 5.1
-1.
+1.þá hættir takkin að virka
 2.
 Þegar hnappurinn var ekki inni ýtti ekki á 5v pinna sem er tengdur við jörðu en inntakspinna er tengd við jörðu. Þetta er til að tryggja að inntakið fljóta ekki á milli 0v og 5v.
 
