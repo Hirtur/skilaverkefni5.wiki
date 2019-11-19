@@ -12,3 +12,11 @@
 5.3
 1.
 Baud hlutfall er það hlutfall sem upplýsingar eru fluttar á samskiptaleið. Í raðgáttarsamhengi þýðir "9600 baud" að raðtengið er fær um að flytja að hámarki 9600 bita á sekúndu.
+
+5.4
+1.
+Þar sem við viljum skrifa til LED með töluna á milli 0 (slökkt) og 255 (full birtustig) munum við nota „kortið“ blokkina til að gera nokkurn kross margföldun fyrir okkur. Farðu í stærðfræðiflokkinn og dragðu út „kort“ reit.
+
+5.5
+
+1.
