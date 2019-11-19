@@ -5,6 +5,10 @@
 
 3.
 
+5.2
+1. Arduino ADC. Arduino ADC eða Analog to Digital Converter tekur inngangsspennu og breytir því í stafrænt gildi. Með venjulegu skipulaginu er hægt að mæla spennu á milli 0V og 5V með upplausn upp á 4,9 mV svo þú getir fengið mikið af smáatriðum þegar þú mælir hliðstæða spennu.
+2.
+
 5.3
 1.
 Baud hlutfall er það hlutfall sem upplýsingar eru fluttar á samskiptaleið. Í raðgáttarsamhengi þýðir "9600 baud" að raðtengið er fær um að flytja að hámarki 9600 bita á sekúndu.
