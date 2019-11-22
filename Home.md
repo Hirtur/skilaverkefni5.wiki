@@ -7,6 +7,8 @@
 
 [kóði](https://github.com/Hirtur/skilaverkefni5/blob/master/5_1.ino)
 
+[video](https://nam.inna.is/api/Attachment/DownloadAttachment/1852049/3?student=1)
+
 5.2
 1. Arduino ADC. Arduino ADC eða Analog to Digital Converter tekur inngangsspennu og breytir því í stafrænt gildi. Með venjulegu skipulaginu er hægt að mæla spennu á milli 0V og 5V með upplausn upp á 4,9 mV svo þú getir fengið mikið af smáatriðum þegar þú mælir hliðstæða spennu.
 
