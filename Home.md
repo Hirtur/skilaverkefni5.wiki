@@ -21,12 +21,14 @@ Baud hlutfall er það hlutfall sem upplýsingar eru fluttar á samskiptaleið. 
 
 1.ég prófaði það en kóðin virkaði ekki eða ég setti tengingarnar vitlausar upp,en það sem gerðist var að peran lýsdist ekki.
 
-2.
+2.Data = Þar sem ég þarf að geyma lengd púlsins
+TimeOut = tímamörk í ms þar sem kóðinn þarf að stoppa eftir að hann hefur náð lengri púls en þetta
+PI_IRSensor = Pinninn þar sem mæla þarf púlsinn frá
 
 
 5.6
 
-1.
+1.Þétti (upphaflega þekktur sem eimsvala) er óvirkur tveggja endar rafmagns hluti sem notaður er til að geyma orku rafstöðueiginleika á rafsviði. Ef rafhlaðan hefur verið fest við þéttann í nægjanlegan tíma, getur enginn straumur streymt í gegnum þéttinn.
 
 2.
 Servó mótor er sérstök gerð mótors sem snýst ekki um í hring, heldur færist til ákveðinnar stöðu og verður þar. Servos snúast venjulega aðeins 180 gráður (helmingur hrings).
