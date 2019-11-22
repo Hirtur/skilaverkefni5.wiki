@@ -37,3 +37,4 @@ Servó mótor er sérstök gerð mótors sem snýst ekki um í hring, heldur fæ
 A skylda hringrás eða máttur hringrás er brot af einu tímabili þar sem merki eða kerfi er virkt. Hringrás Duty er almennt gefin upp sem hundraðshluti eða hlutfall, Þannig þýðir 60% vaktatímabil að merkið er á 60% tímans en slökkt á 40% tímans.
 
 2.
+hann starfar hringrás lýsir þeim tíma sem merki er í háu (á) ástandi sem hlutfall af heildartíma þess sem það tekur að ljúka einni lotu. Tíðnin ákvarðar hversu hratt PWM lýkur hringrás.
