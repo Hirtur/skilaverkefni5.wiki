@@ -16,6 +16,8 @@
 
 [kóði](https://github.com/Hirtur/skilaverkefni5/blob/master/5_2.ino)
 
+[video](https://nam.inna.is/api/Attachment/DownloadAttachment/1852052/3?student=1)
+
 5.3
 1.
 Baud hlutfall er það hlutfall sem upplýsingar eru fluttar á samskiptaleið. Í raðgáttarsamhengi þýðir "9600 baud" að raðtengið er fær um að flytja að hámarki 9600 bita á sekúndu.
