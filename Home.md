@@ -3,7 +3,7 @@
 2.
 Þegar hnappurinn var ekki inni ýtti ekki á 5v pinna sem er tengdur við jörðu en inntakspinna er tengd við jörðu. Þetta er til að tryggja að inntakið fljóta ekki á milli 0v og 5v.
 
-3.
+3.búin að senda.
 
 5.2
 1. Arduino ADC. Arduino ADC eða Analog to Digital Converter tekur inngangsspennu og breytir því í stafrænt gildi. Með venjulegu skipulaginu er hægt að mæla spennu á milli 0V og 5V með upplausn upp á 4,9 mV svo þú getir fengið mikið af smáatriðum þegar þú mælir hliðstæða spennu.
