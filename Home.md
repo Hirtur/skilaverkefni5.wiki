@@ -19,4 +19,21 @@ Baud hlutfall er það hlutfall sem upplýsingar eru fluttar á samskiptaleið. 
 
 5.5
 
+1.ég prófaði það en kóðin virkaði ekki eða ég setti tengingarnar vitlausar upp,en það sem gerðist var að peran lýsdist ekki.
+
+2.
+
+
+5.6
+
 1.
+
+2.
+Servó mótor er sérstök gerð mótors sem snýst ekki um í hring, heldur færist til ákveðinnar stöðu og verður þar. Servos snúast venjulega aðeins 180 gráður (helmingur hrings).
+
+5.7
+
+1.
+A skylda hringrás eða máttur hringrás er brot af einu tímabili þar sem merki eða kerfi er virkt. Hringrás Duty er almennt gefin upp sem hundraðshluti eða hlutfall, Þannig þýðir 60% vaktatímabil að merkið er á 60% tímans en slökkt á 40% tímans.
+
+2.
