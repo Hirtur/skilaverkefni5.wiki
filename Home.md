@@ -13,6 +13,7 @@
 2.Ef þú gerir hliðstæða-til-stafrænu umbreytingu á hnappinn muntu líklegast sjá ADC gildi mjög nálægt 1023.
 
 [kóði](https://github.com/Hirtur/skilaverkefni5/blob/master/5_2.ino)
+
 5.3
 1.
 Baud hlutfall er það hlutfall sem upplýsingar eru fluttar á samskiptaleið. Í raðgáttarsamhengi þýðir "9600 baud" að raðtengið er fær um að flytja að hámarki 9600 bita á sekúndu.
