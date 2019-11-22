@@ -32,6 +32,8 @@ Baud hlutfall er það hlutfall sem upplýsingar eru fluttar á samskiptaleið. 
 
 [kóði](https://github.com/Hirtur/skilaverkefni5/blob/master/5_5.ino)
 
+[video](https://nam.inna.is/api/Attachment/DownloadAttachment/1852053/3?student=1)
+
 2.Data = Þar sem ég þarf að geyma lengd púlsins
 TimeOut = tímamörk í ms þar sem kóðinn þarf að stoppa eftir að hann hefur náð lengri púls en þetta
 PI_IRSensor = Pinninn þar sem mæla þarf púlsinn frá
